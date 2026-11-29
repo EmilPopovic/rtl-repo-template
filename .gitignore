@@ -1,0 +1,10 @@
+.direnv/
+result
+result-*
+.slang/local/
+.bender/
+Bender.local
+sources.f
+*.log
+*.bin
+*.img

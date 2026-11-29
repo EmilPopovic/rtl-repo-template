@@ -1,0 +1,14 @@
+{
+  "flags": "--top module_top --timescale 1ns/1ps -Wno-duplicate-definition -Wno-case-redundant-default --suppress-warnings .bender/...,rtl/vendored/... -Weverything",
+  "build": "sources.f",
+  "index": [
+    {
+      "dirs": [
+        "rtl",
+        "target/sim/rtl",
+        ".bender/git/checkouts"
+      ],
+      "excludeDirs": ["build", "obj_dir"]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+package:
+  name: name-of-your-package
+  description: "A short description of your package"
+  authors:
+    - "Your Name <your.email@example.com>"
+    - "Another Author <author@example.com>"
+
+#dependencies:
+#  - dep-name: { git: "https://github.com/user/repo.git", version: 0.2.4 }
+
+#vendor_package:
+#  - name: vendor-package-name
+#    target_dir: "rtl/vendored/vendor-package-name"
+#    upstream:
+#      git: "https://github.com/user/vendor-package-name.git"
+#      rev: "commit-hash"
+#    patch_dir: "rtl/vendored/patches/vendor-package-name"
+
+sources:
+  # Vendor sources in compile order
+  #- rtl/vendored/vendor-package-name/.../module-name.sv
+  # Add your own sources here
+  - rtl/module_top.sv
