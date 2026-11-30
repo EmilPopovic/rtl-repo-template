@@ -3,15 +3,10 @@
   "configurations": [
     {
       "name": "Linux",
-      "compilerPath": "${env:VSCODE_CXX}",
+      "compileCommands": "${workspaceFolder}/target/sim/build/compile_commands.json",
+      "compilerPath": "g++",
       "cStandard": "c17",
-      "cppStandard": "gnu++17",
-      "includePath": [
-        "${workspaceFolder}/target/sim/cpp",
-        "${workspaceFolder}/target/sim/build/**",
-        "${env:VERILATOR_ROOT}/include",
-        "${env:VERILATOR_ROOT}/include/vltstd"
-      ]
+      "cppStandard": "gnu++17"
     }
   ]
 }
