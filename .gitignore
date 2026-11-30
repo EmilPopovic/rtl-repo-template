@@ -10,4 +10,3 @@ sources.f
 *.img
 *.fst
 *.vcd
-verif/directed/logs/
