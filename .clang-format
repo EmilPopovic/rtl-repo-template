@@ -1,0 +1,7 @@
+# Formatting for the C++ testbenches in target/sim/cpp
+BasedOnStyle: Google
+IndentWidth: 4
+AccessModifierOffset: -2
+ColumnLimit: 100
+DerivePointerAlignment: false
+PointerAlignment: Left

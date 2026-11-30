@@ -8,3 +8,6 @@ sources.f
 *.log
 *.bin
 *.img
+*.fst
+*.vcd
+verif/directed/logs/

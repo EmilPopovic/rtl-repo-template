@@ -1,5 +1,5 @@
 {
-  description = "";
+  description = "name-of-your-package development environment";
 
   nixConfig = {
     extra-substituters = [ "https://nix-cache.fossi-foundation.org" ];
@@ -29,16 +29,13 @@
           yosys-full = nix-eda.packages.${system}.yosysFull;
         in {
           default = pkgs.mkShell {
-            name = "default-dev-shell";
+            name = "name-of-your-package";
             packages = (with pkgs; [
-              iverilog
               verilator
               bender
               gtkwave
-              openocd
-              uv
-              haskellPackages.sv2v
             ]) ++ [
+              sv-lang
               yosys-full
             ];
           };
