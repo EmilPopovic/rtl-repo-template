@@ -1,17 +1,33 @@
 {
   "verilog.linting.linter": "none",
   "C_Cpp.intelliSenseEngine": "default",
+  "C_Cpp.formatting": "clangFormat",
   "clangd.enable": false,
   "direnv.restart.automatic": true,
-  
-  // Language rules
+
+  // Language rules, mirrored in .editorconfig for other editors
   "editor.rulers": [100],
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
   "[markdown]": {
-    "editor.rulers": []
+    "editor.rulers": [],
+    "files.trimTrailingWhitespace": false
   },
-  "[systemverilog][json][yaml]": {
+  "[systemverilog][json][jsonc][yaml]": {
     "editor.tabSize": 2,
     "editor.insertSpaces": true,
     "editor.detectIndentation": false
+  },
+  "[cpp][c][python][tcl]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false
+  },
+  "[makefile]": {
+    "editor.insertSpaces": false,
+    "editor.detectIndentation": false
+  },
+  "files.associations": {
+    "*.vlt": "systemverilog"
   }
 }

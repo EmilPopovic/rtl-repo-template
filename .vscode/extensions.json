@@ -2,7 +2,8 @@
   "recommendations": [
     "hudson-river-trading.vscode-slang",
     "ms-vscode.cpptools",
-    "mkhl.direnv"
+    "mkhl.direnv",
+    "editorconfig.editorconfig"
   ],
   "unwantedRecommendations": [
     "llvm-vs-code-extensions.vscode-clangd",

@@ -3,15 +3,14 @@
   "configurations": [
     {
       "name": "Linux",
-      "compilerPath": "/usr/bin/gcc",
+      "compilerPath": "${env:VSCODE_CXX}",
       "cStandard": "c17",
       "cppStandard": "gnu++17",
       "includePath": [
         "${workspaceFolder}/target/sim/cpp",
+        "${workspaceFolder}/target/sim/build/**",
         "${env:VERILATOR_ROOT}/include",
-        "${env:VERILATOR_ROOT}/include/vltstd",
-        "/usr/share/verilator/include",
-        "/usr/share/verilator/include/vltstd"
+        "${env:VERILATOR_ROOT}/include/vltstd"
       ]
     }
   ]
